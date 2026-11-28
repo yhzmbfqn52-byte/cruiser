@@ -1,0 +1,51 @@
+keys,en,nl,fr,de
+app_title,"CRUISER  /  Program your route","CRUISER  /  Programmeer je route","CRUISER  /  Programme ton parcours","CRUISER  /  Programmiere deine Route"
+level_1_title,The first detour,De eerste omweg,Le premier détour,Der erste Umweg
+level_1_hint,Find the gaps between the walls and drive to the star.,Vind de openingen tussen de muren en rijd naar de ster.,Trouve les passages entre les murs et rejoins l’étoile.,Finde die Lücken zwischen den Mauern und fahre zum Stern.
+level_2_title,Among the rocks,Tussen de rotsen,Entre les rochers,Zwischen den Felsen
+level_2_hint,The two walls have openings at different heights.,De twee muren hebben openingen op verschillende hoogtes.,Les deux murs ont des passages à des hauteurs différentes.,Die beiden Mauern haben Öffnungen auf unterschiedlichen Höhen.
+level_3_title,The zigzag path,Het zigzagpad,Le chemin en zigzag,Der Zickzackweg
+level_3_hint,Follow the zigzag path. What pattern can you repeat?,Volg het zigzagpad. Welk patroon kun je herhalen?,Suis le chemin en zigzag. Quel motif peux-tu répéter?,Folge dem Zickzackweg. Welches Muster kannst du wiederholen?
+level_4_title,Look ahead,Kijk vooruit,Anticipe,Schau voraus
+level_4_hint,Avoid the obstacles. IF WALL_RIGHT also detects rocks and animals.,Ontwijk de hindernissen. ALS MUUR_RECHTS ziet ook rotsen en dieren.,Évite les obstacles. SI MUR_DROITE détecte aussi les rochers et les animaux.,Weiche den Hindernissen aus. WENN WAND_RECHTS erkennt auch Felsen und Tiere.
+legend,"Yellow: Cruiser   Green: goal   Orange: wall   Gray: rock   Purple: animal","Geel: Cruiser   Groen: doel   Oranje: muur   Grijs: rots   Paars: dier","Jaune : Cruiser   Vert : objectif   Orange : mur   Gris : rocher   Violet : animal","Gelb: Cruiser   Grün: Ziel   Orange: Mauer   Grau: Felsen   Lila: Tier"
+your_program,YOUR PROGRAM,JOUW PROGRAMMA,TON PROGRAMME,DEIN PROGRAMM
+editor_placeholder,Type your commands here...,Typ hier je commando’s...,Saisis tes commandes ici...,Gib hier deine Befehle ein...
+button_start,Start,Start,Démarrer,Start
+button_step,Step,Stap,Pas,Schritt
+button_reset,Reset,Opnieuw,Recommencer,Zurücksetzen
+button_next,Next,Volgend,Suivant,Weiter
+help_heading,COMMANDS,COMMANDO'S,COMMANDES,BEFEHLE
+help_moves,"%s, %s, %s, %s [%s]","%s, %s, %s, %s [%s]","%s, %s, %s, %s [%s]","%s, %s, %s, %s [%s]"
+help_optional_count,optional count,eventueel aantal,nombre facultatif,optionale Anzahl
+help_repeat,"%s %s ... %s","%s %s ... %s","%s %s ... %s","%s %s ... %s"
+help_count,count,aantal,nombre,Anzahl
+help_if,"%s %s_%s %s ... %s ... %s","%s %s_%s %s ... %s ... %s","%s %s_%s %s ... %s ... %s","%s %s_%s %s ... %s ... %s"
+help_wall,"WALL checks walls, rocks, animals, and the edge of the board.","MUUR controleert muren, rotsen, dieren en de rand van het bord.","MUR vérifie les murs, les rochers, les animaux et le bord du plateau.","WAND prüft Mauern, Felsen, Tiere und den Spielfeldrand."
+help_other_walls,"Also %s_%s, %s_%s, and %s_%s.","Ook %s_%s, %s_%s en %s_%s.","Aussi %s_%s, %s_%s et %s_%s.","Auch %s_%s, %s_%s und %s_%s."
+help_comment,A line starting with # is a comment.,Een regel die begint met # is commentaar.,Une ligne commençant par # est un commentaire.,"Eine Zeile, die mit # beginnt, ist ein Kommentar."
+level_number,Level %d / %d  ·  %s,Level %d / %d  ·  %s,Niveau %d / %d  ·  %s,Level %d / %d  ·  %s
+status_ready,Write your program and press Start or Step.,Schrijf je programma en druk op Start of Stap.,Écris ton programme puis appuie sur Démarrer ou Pas.,Schreibe dein Programm und drücke auf Start oder Schritt.
+status_reset,Reset! Edit your program or try the same route again.,Opnieuw! Pas je programma aan of probeer dezelfde route.,Recommencé ! Modifie ton programme ou réessaie le même parcours.,Zurückgesetzt! Ändere dein Programm oder versuche dieselbe Route erneut.
+status_moving,Moving... %d steps.,Onderweg... %d stappen.,En route... %d pas.,Unterwegs... %d Schritte.
+status_won,Level complete! You reached the goal in %d steps.,Level geslaagd! Je bereikte het doel in %d stappen.,Niveau réussi ! Tu as atteint l’objectif en %d pas.,Level geschafft! Du hast das Ziel in %d Schritten erreicht.
+status_all_won,You completed all levels!,Je hebt alle levels voltooid!,Tu as terminé tous les niveaux !,Du hast alle Level abgeschlossen!
+status_done,"Your program ended, but the goal has not been reached yet.","Je programma is afgelopen, maar het doel is nog niet bereikt.","Ton programme est terminé, mais l’objectif n’a pas encore été atteint.","Dein Programm ist beendet, aber das Ziel wurde noch nicht erreicht."
+example_1_comment,Now find a way to the star.,Zoek nu een weg naar de ster.,Trouve maintenant un chemin jusqu’à l’étoile.,Finde jetzt einen Weg zum Stern.
+example_2_comment,Find a route through both walls.,Zoek een route door beide muren.,Trouve un chemin à travers les deux murs.,Finde einen Weg durch beide Mauern.
+example_3_comment,What step comes next?,Welke stap volgt?,Quelle est l’étape suivante ?,Was ist der nächste Schritt?
+example_4_comment_1,Keep checking whether the space to the right is clear.,Kijk steeds of het vakje rechts vrij is.,Vérifie toujours si la case à droite est libre.,"Prüfe immer, ob das Feld rechts frei ist."
+example_4_comment_2,Avoid the obstacle.,Ontwijk de hindernis.,Évite l’obstacle.,Weiche dem Hindernis aus.
+error_empty,Add at least one command.,Voeg minstens één commando toe.,Ajoute au moins une commande.,Füge mindestens einen Befehl hinzu.
+error_unexpected,Line %d: unexpected %s.,Regel %d: onverwacht %s.,Ligne %d : %s inattendu.,Zeile %d: unerwartetes %s.
+error_move_syntax,"Line %d: for example, %s 3.","Regel %d: gebruik bijvoorbeeld %s 3.","Ligne %d : par exemple, %s 3.","Zeile %d: zum Beispiel %s 3."
+error_count,Line %d: the count must be between 1 and %d.,Regel %d: het aantal moet tussen 1 en %d liggen.,Ligne %d : le nombre doit être compris entre 1 et %d.,Zeile %d: die Anzahl muss zwischen 1 und %d liegen.
+error_repeat_syntax,Line %d: use %s followed by a count.,Regel %d: gebruik %s gevolgd door een aantal.,Ligne %d : utilise %s suivi d’un nombre.,Zeile %d: verwende %s gefolgt von einer Anzahl.
+error_nested,Line %d: too many nested blocks.,Regel %d: te veel geneste blokken.,Ligne %d : trop de blocs imbriqués.,Zeile %d: zu viele verschachtelte Blöcke.
+error_repeat_missing,"Line %d: block is missing its closing %s.","Regel %d: het blok mist de afsluitende %s.","Ligne %d : il manque le %s de fermeture du bloc.","Zeile %d: dem Block fehlt das abschließende %s."
+error_if_syntax,"Line %d: for example, %s %s_%s %s.","Regel %d: gebruik bijvoorbeeld %s %s_%s %s.","Ligne %d : par exemple, %s %s_%s %s.","Zeile %d: zum Beispiel %s %s_%s %s."
+error_if_missing,"Line %d: conditional block is missing its closing %s.","Regel %d: het ALS-blok mist de afsluitende %s.","Ligne %d : il manque le %s de fermeture du bloc conditionnel.","Zeile %d: dem WENN-Block fehlt das abschließende %s."
+error_unknown,Line %d: unknown command '%s'.,Regel %d: onbekend commando '%s'.,Ligne %d : commande « %s » inconnue.,Zeile %d: unbekannter Befehl „%s“.
+error_operations,Too many operations without moving.,Te veel bewerkingen zonder beweging.,Trop d’opérations sans déplacement.,Zu viele Befehle ohne Bewegung.
+error_max_steps,Maximum of %d steps reached.,Maximum van %d stappen bereikt.,Le maximum de %d pas est atteint.,Maximum von %d Schritten erreicht.
+error_collision,Collision! There is an obstacle in that direction.,Botsing! Er is een hindernis in die richting.,Collision ! Il y a un obstacle dans cette direction.,Zusammenstoß! In dieser Richtung befindet sich ein Hindernis.
