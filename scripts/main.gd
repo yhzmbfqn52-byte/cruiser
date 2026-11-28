@@ -60,12 +60,29 @@ var layout: BoxContainer
 
 
 func _ready() -> void:
-	var system_locale := TranslationServer.get_locale().substr(0, 2).to_lower()
+	var override_locale := _get_language_override()
+	var system_locale := override_locale
+	if system_locale.is_empty():
+		system_locale = TranslationServer.get_locale().substr(0, 2).to_lower()
 	TranslationServer.set_locale(system_locale if system_locale in ["en", "nl", "fr", "de"] else "en")
 	_build_ui()
 	_load_level()
 	get_viewport().size_changed.connect(_resize_layout)
 	_resize_layout()
+
+
+func _get_language_override() -> String:
+	var args := OS.get_cmdline_args()
+	for i in args.size():
+		if args[i] == "--language" and i + 1 < args.size():
+			return args[i + 1].substr(0, 2).to_lower()
+		if args[i].begins_with("--language="):
+			return args[i].split("=", true, 1)[1].substr(0, 2).to_lower()
+	if OS.has_feature("web"):
+		var browser_locale = JavaScriptBridge.eval("new URLSearchParams(window.location.search).get('lang') || ''")
+		if browser_locale != null:
+			return str(browser_locale).substr(0, 2).to_lower()
+	return ""
 
 
 func _build_ui() -> void:
